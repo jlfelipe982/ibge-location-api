@@ -1,0 +1,53 @@
+[
+  {
+    "id": "1797449129860",
+    "titulo": "Shopping RioMar",
+    "objetivo": "Comprar coisinhas de final de ano",
+    "bairro": "Pina",
+    "latitude": -8.085941954279619,
+    "longitude": -34.89376701414585,
+    "ibge": {
+      "codigo": "2611606",
+      "municipio": "Recife",
+      "uf": "PE",
+      "microrregiao": "Recife",
+      "mesorregiao": "Metropolitana de Recife",
+      "regiaoImediata": "Recife"
+    },
+    "dataCriacao": "16/12/2026"
+  },
+  {
+    "id": "1797449948527",
+    "titulo": "Praia de Boa Viagem",
+    "objetivo": "Final de Semana",
+    "bairro": "Boa Viagem",
+    "latitude": -8.103397124457919,
+    "longitude": -34.88568551838398,
+    "ibge": {
+      "codigo": "2611606",
+      "municipio": "Recife",
+      "uf": "PE",
+      "microrregiao": "Recife",
+      "mesorregiao": "Metropolitana de Recife",
+      "regiaoImediata": "Recife"
+    },
+    "dataCriacao": "16/12/2026"
+  },
+  {
+    "id": "1797450952169",
+    "titulo": "marco zero",
+    "objetivo": "Ir amanhã",
+    "bairro": "Bairro do Recife",
+    "latitude": -8.063147457141374,
+    "longitude": -34.87130854278803,
+    "ibge": {
+      "codigo": "2611606",
+      "municipio": "Recife",
+      "uf": "PE",
+      "microrregiao": "Recife",
+      "mesorregiao": "Metropolitana de Recife",
+      "regiaoImediata": "Recife"
+    },
+    "dataCriacao": "16/12/2026"
+  }
+]
