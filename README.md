@@ -21,3 +21,11 @@ ibge-location-api/
 ├── .gitignore
 ├── package.json
 └── package-lock.json
+
+## Endpoints disponíveis
+A URL base local é http://localhost:3000/api.
+
+# 1. Listar locais salvos
+ #- Método: GET
+ #- Rota: /locais
+# Descrição: Retorna todos os locais cadastrados no db.json, ordenados do mais recente para o mais antigo.
