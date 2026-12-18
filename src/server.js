@@ -10,7 +10,7 @@ app.use(express.json());
 app.use('/api', locaisRoutes);
 
 app.get('/', (req, res) => {
-  res.json({ status: 'API Recife Explorer online', endpoints: ['/api/locais'] });
+  res.json({ status: 'API Brasil Explorer online', endpoints: ['/api/locais'] });
 });
 
 app.listen(PORT, '0.0.0.0', () => {
